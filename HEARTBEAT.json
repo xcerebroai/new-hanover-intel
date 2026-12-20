@@ -3,95 +3,95 @@
   "per_source": {
     "property_owners": {
       "ok": true,
-      "elapsed_sec": 1.4,
-      "last_attempt_at": "2026-12-19T10:00:03.460186+00:00",
-      "last_success_at": "2026-12-19T10:00:03.460186+00:00"
+      "elapsed_sec": 51.4,
+      "last_attempt_at": "2026-12-20T10:00:53.487603+00:00",
+      "last_success_at": "2026-12-20T10:00:53.487603+00:00"
     },
     "energov_permits_demolition": {
       "ok": false,
-      "elapsed_sec": 16.0,
-      "last_attempt_at": "2026-12-19T10:00:19.479762+00:00"
+      "elapsed_sec": 15.6,
+      "last_attempt_at": "2026-12-20T10:01:09.131068+00:00"
     },
     "energov_permits_floodplain": {
       "ok": false,
-      "elapsed_sec": 16.6,
-      "last_attempt_at": "2026-12-19T10:00:36.082143+00:00"
+      "elapsed_sec": 22.7,
+      "last_attempt_at": "2026-12-20T10:01:31.855561+00:00"
     },
     "energov_permits_occupancy": {
       "ok": false,
-      "elapsed_sec": 16.4,
-      "last_attempt_at": "2026-12-19T10:00:52.473376+00:00"
+      "elapsed_sec": 16.8,
+      "last_attempt_at": "2026-12-20T10:01:48.607527+00:00"
     },
     "nhc_stormwater": {
       "ok": true,
-      "elapsed_sec": 1.2,
-      "last_attempt_at": "2026-12-19T10:00:53.673238+00:00",
-      "last_success_at": "2026-12-19T10:00:53.673238+00:00"
+      "elapsed_sec": 1.1,
+      "last_attempt_at": "2026-12-20T10:01:49.749433+00:00",
+      "last_success_at": "2026-12-20T10:01:49.749433+00:00"
     },
     "delinquent_tax": {
       "ok": true,
-      "elapsed_sec": 0.4,
-      "last_attempt_at": "2026-12-19T10:00:54.089120+00:00",
-      "last_success_at": "2026-12-19T10:00:54.089120+00:00"
+      "elapsed_sec": 0.3,
+      "last_attempt_at": "2026-12-20T10:01:50.007705+00:00",
+      "last_success_at": "2026-12-20T10:01:50.007705+00:00"
     },
     "nhc_foreclosures": {
       "ok": true,
-      "elapsed_sec": 0.7,
-      "last_attempt_at": "2026-12-19T10:00:54.769289+00:00",
-      "last_success_at": "2026-12-19T10:00:54.769289+00:00"
+      "elapsed_sec": 0.2,
+      "last_attempt_at": "2026-12-20T10:01:50.244986+00:00",
+      "last_success_at": "2026-12-20T10:01:50.244986+00:00"
     },
     "starnews_legals": {
       "ok": true,
       "elapsed_sec": 1.0,
-      "last_attempt_at": "2026-12-19T10:00:55.780366+00:00",
-      "last_success_at": "2026-12-19T10:00:55.780366+00:00"
+      "last_attempt_at": "2026-12-20T10:01:51.245159+00:00",
+      "last_success_at": "2026-12-20T10:01:51.245159+00:00"
     },
     "rod_foreclosure": {
       "ok": true,
-      "elapsed_sec": 744.4,
-      "last_attempt_at": "2026-12-19T10:13:20.216582+00:00",
-      "last_success_at": "2026-12-19T10:13:20.216582+00:00"
+      "elapsed_sec": 312.1,
+      "last_attempt_at": "2026-12-20T10:07:03.355864+00:00",
+      "last_success_at": "2026-12-20T10:07:03.355864+00:00"
     },
     "rod_estate_deed": {
       "ok": true,
-      "elapsed_sec": 390.4,
-      "last_attempt_at": "2026-12-19T10:19:50.628170+00:00",
-      "last_success_at": "2026-12-19T10:19:50.628170+00:00"
+      "elapsed_sec": 702.1,
+      "last_attempt_at": "2026-12-20T10:18:45.429609+00:00",
+      "last_success_at": "2026-12-20T10:18:45.429609+00:00"
     },
     "rod_judgment": {
       "ok": true,
-      "elapsed_sec": 12.2,
-      "last_attempt_at": "2026-12-19T10:20:02.779766+00:00",
-      "last_success_at": "2026-12-19T10:20:02.779766+00:00"
+      "elapsed_sec": 18.0,
+      "last_attempt_at": "2026-12-20T10:19:03.407798+00:00",
+      "last_success_at": "2026-12-20T10:19:03.407798+00:00"
     },
     "rod_lien": {
       "ok": true,
-      "elapsed_sec": 5.4,
-      "last_attempt_at": "2026-12-19T10:20:08.160078+00:00",
-      "last_success_at": "2026-12-19T10:20:08.160078+00:00"
+      "elapsed_sec": 4.9,
+      "last_attempt_at": "2026-12-20T10:19:08.305509+00:00",
+      "last_success_at": "2026-12-20T10:19:08.305509+00:00"
     },
     "rod_quitclaim": {
       "ok": true,
-      "elapsed_sec": 5.5,
-      "last_attempt_at": "2026-12-19T10:20:13.638542+00:00",
-      "last_success_at": "2026-12-19T10:20:13.638542+00:00"
+      "elapsed_sec": 5.2,
+      "last_attempt_at": "2026-12-20T10:19:13.466285+00:00",
+      "last_success_at": "2026-12-20T10:19:13.466285+00:00"
     },
     "rod_deed_of_gift": {
       "ok": true,
-      "elapsed_sec": 5.4,
-      "last_attempt_at": "2026-12-19T10:20:19.008540+00:00",
-      "last_success_at": "2026-12-19T10:20:19.008540+00:00"
+      "elapsed_sec": 5.0,
+      "last_attempt_at": "2026-12-20T10:19:18.509759+00:00",
+      "last_success_at": "2026-12-20T10:19:18.509759+00:00"
     },
     "rod_separation": {
       "ok": true,
-      "elapsed_sec": 5.5,
-      "last_attempt_at": "2026-12-19T10:20:24.488540+00:00",
-      "last_success_at": "2026-12-19T10:20:24.488540+00:00"
+      "elapsed_sec": 5.1,
+      "last_attempt_at": "2026-12-20T10:19:23.573820+00:00",
+      "last_success_at": "2026-12-20T10:19:23.573820+00:00"
     },
     "rod_satisfaction": {
       "ok": false,
-      "elapsed_sec": 316.7,
-      "last_attempt_at": "2026-12-19T10:25:41.232757+00:00"
+      "elapsed_sec": 318.0,
+      "last_attempt_at": "2026-12-20T10:24:41.607169+00:00"
     }
   },
   "failed_sources": [
@@ -100,6 +100,6 @@
     "energov_permits_occupancy",
     "rod_satisfaction"
   ],
-  "last_pipeline_at": "2026-12-19T10:26:04.475727+00:00",
+  "last_pipeline_at": "2026-12-20T10:25:05.810226+00:00",
   "last_pipeline_ok": true
 }
