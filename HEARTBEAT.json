@@ -3,88 +3,88 @@
   "per_source": {
     "property_owners": {
       "ok": true,
-      "elapsed_sec": 6.9,
-      "last_attempt_at": "2026-12-28T10:00:08.602482+00:00",
-      "last_success_at": "2026-12-28T10:00:08.602482+00:00"
+      "elapsed_sec": 1.4,
+      "last_attempt_at": "2026-12-29T10:00:03.315072+00:00",
+      "last_success_at": "2026-12-29T10:00:03.315072+00:00"
     },
     "energov_permits_demolition": {
       "ok": false,
-      "elapsed_sec": 15.7,
-      "last_attempt_at": "2026-12-28T10:00:24.280860+00:00"
+      "elapsed_sec": 15.9,
+      "last_attempt_at": "2026-12-29T10:00:19.254736+00:00"
     },
     "energov_permits_floodplain": {
       "ok": false,
-      "elapsed_sec": 54.7,
-      "last_attempt_at": "2026-12-28T10:01:19.030803+00:00"
+      "elapsed_sec": 16.4,
+      "last_attempt_at": "2026-12-29T10:00:35.630425+00:00"
     },
     "energov_permits_occupancy": {
       "ok": false,
-      "elapsed_sec": 28.0,
-      "last_attempt_at": "2026-12-28T10:01:47.047703+00:00"
+      "elapsed_sec": 16.3,
+      "last_attempt_at": "2026-12-29T10:00:51.961916+00:00"
     },
     "nhc_stormwater": {
       "ok": true,
-      "elapsed_sec": 7.8,
-      "last_attempt_at": "2026-12-28T10:01:54.892998+00:00",
-      "last_success_at": "2026-12-28T10:01:54.892998+00:00"
+      "elapsed_sec": 2.0,
+      "last_attempt_at": "2026-12-29T10:00:53.939796+00:00",
+      "last_success_at": "2026-12-29T10:00:53.939796+00:00"
     },
     "delinquent_tax": {
       "ok": true,
       "elapsed_sec": 0.2,
-      "last_attempt_at": "2026-12-28T10:01:55.108752+00:00",
-      "last_success_at": "2026-12-28T10:01:55.108752+00:00"
+      "last_attempt_at": "2026-12-29T10:00:54.158265+00:00",
+      "last_success_at": "2026-12-29T10:00:54.158265+00:00"
     },
     "nhc_foreclosures": {
       "ok": true,
       "elapsed_sec": 0.2,
-      "last_attempt_at": "2026-12-28T10:01:55.311617+00:00",
-      "last_success_at": "2026-12-28T10:01:55.311617+00:00"
+      "last_attempt_at": "2026-12-29T10:00:54.348428+00:00",
+      "last_success_at": "2026-12-29T10:00:54.348428+00:00"
     },
     "starnews_legals": {
       "ok": true,
-      "elapsed_sec": 1.0,
-      "last_attempt_at": "2026-12-28T10:01:56.291538+00:00",
-      "last_success_at": "2026-12-28T10:01:56.291538+00:00"
+      "elapsed_sec": 16.2,
+      "last_attempt_at": "2026-12-29T10:01:10.570117+00:00",
+      "last_success_at": "2026-12-29T10:01:10.570117+00:00"
     },
     "rod_foreclosure": {
       "ok": false,
-      "elapsed_sec": 34.1,
-      "last_attempt_at": "2026-12-28T10:02:30.425243+00:00"
+      "elapsed_sec": 123.9,
+      "last_attempt_at": "2026-12-29T10:03:14.516905+00:00"
     },
     "rod_estate_deed": {
       "ok": false,
-      "elapsed_sec": 35.1,
-      "last_attempt_at": "2026-12-28T10:03:05.502796+00:00"
+      "elapsed_sec": 30.5,
+      "last_attempt_at": "2026-12-29T10:03:44.982212+00:00"
     },
     "rod_judgment": {
       "ok": false,
-      "elapsed_sec": 34.1,
-      "last_attempt_at": "2026-12-28T10:03:39.568402+00:00"
+      "elapsed_sec": 304.0,
+      "last_attempt_at": "2026-12-29T10:08:48.964166+00:00"
     },
     "rod_lien": {
       "ok": false,
-      "elapsed_sec": 34.1,
-      "last_attempt_at": "2026-12-28T10:04:13.633816+00:00"
+      "elapsed_sec": 94.0,
+      "last_attempt_at": "2026-12-29T10:10:23.001810+00:00"
     },
     "rod_quitclaim": {
       "ok": false,
-      "elapsed_sec": 35.0,
-      "last_attempt_at": "2026-12-28T10:04:48.611246+00:00"
+      "elapsed_sec": 30.4,
+      "last_attempt_at": "2026-12-29T10:10:53.389458+00:00"
     },
     "rod_deed_of_gift": {
       "ok": false,
-      "elapsed_sec": 34.1,
-      "last_attempt_at": "2026-12-28T10:05:22.683832+00:00"
+      "elapsed_sec": 30.4,
+      "last_attempt_at": "2026-12-29T10:11:23.781890+00:00"
     },
     "rod_separation": {
       "ok": false,
-      "elapsed_sec": 34.0,
-      "last_attempt_at": "2026-12-28T10:05:56.725553+00:00"
+      "elapsed_sec": 30.4,
+      "last_attempt_at": "2026-12-29T10:11:54.193662+00:00"
     },
     "rod_satisfaction": {
       "ok": false,
-      "elapsed_sec": 34.1,
-      "last_attempt_at": "2026-12-28T10:06:30.789089+00:00"
+      "elapsed_sec": 123.9,
+      "last_attempt_at": "2026-12-29T10:13:58.080437+00:00"
     }
   },
   "failed_sources": [
@@ -100,6 +100,6 @@
     "rod_separation",
     "rod_satisfaction"
   ],
-  "last_pipeline_at": "2026-12-28T10:06:56.157959+00:00",
+  "last_pipeline_at": "2026-12-29T10:14:22.819584+00:00",
   "last_pipeline_ok": true
 }
